@@ -1,0 +1,5 @@
+# Same snapshot as aoc-twenty-five, so the compiler and packages are already cached.
+snapshot: nightly-2025-12-20
+
+packages:
+- .

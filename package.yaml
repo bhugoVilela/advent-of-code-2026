@@ -1,0 +1,56 @@
+name:                aoc-twenty-six
+version:             0.1.0.0
+license:             BSD-3-Clause
+
+dependencies:
+- base >= 4.7 && < 5
+- containers
+- unordered-containers
+- split
+- mtl
+- deepseq
+- linear
+- pqueue
+- parallel
+
+ghc-options:
+- -Wall
+- -Wcompat
+- -Widentities
+- -Wincomplete-record-updates
+- -Wno-incomplete-uni-patterns
+- -Wno-incomplete-patterns
+- -Wno-missing-export-lists
+- -Wno-name-shadowing
+- -Wno-x-partial
+- -Wmissing-home-modules
+- -Wpartial-fields
+- -Wredundant-constraints
+- -O2
+
+library:
+  source-dirs: src
+
+executables:
+  aoc:
+    main:                Main.hs
+    source-dirs:         app
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - aoc-twenty-six
+    - optparse-applicative
+
+tests:
+  aoc-twenty-six-test:
+    main:                Spec.hs
+    source-dirs:         test
+    ghc-options:
+    - -threaded
+    - -rtsopts
+    - -with-rtsopts=-N
+    dependencies:
+    - aoc-twenty-six
+    - hspec

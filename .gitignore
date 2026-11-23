@@ -1,0 +1,8 @@
+.stack-work/
+dist-newstyle/
+*.cabal
+*~
+tags
+# Puzzle inputs and samples can't be redistributed:
+# https://adventofcode.com/2026/about#faq_copying
+assets/
