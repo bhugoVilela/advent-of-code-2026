@@ -4,7 +4,6 @@ title: "Advent of Code 2026 has arrived!"
 description: "Solving day 1 in Haskell"
 pubDate: 2026-12-01
 tags: [Haskell, Advent of Code]
-draft: true
 ---
 -}
 
