@@ -13,6 +13,7 @@ dependencies:
 - linear
 - pqueue
 - parallel
+- parsec
 
 ghc-options:
 - -Wall
